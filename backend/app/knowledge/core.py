@@ -11,7 +11,7 @@ try:
 except ImportError:  # pragma: no cover
     jieba = None
 
-from .models import RetrievedDoc
+from ..models import RetrievedDoc
 
 _TOKEN_RE = re.compile(r"[a-zA-Z0-9_]+|[一-鿿]")
 
