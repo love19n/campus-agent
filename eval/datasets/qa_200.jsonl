@@ -1,0 +1,5 @@
+{"case_id":"qa-001","question":"计算机专业的录取分数线是多少？","expected_route":"admissions","gold_doc_ids":["zs-002"],"gold_answer":"各省分数线不同，以当年省级招生考试机构公布为准。","tags":["admissions","single_turn"]}
+{"case_id":"qa-002","question":"这学期什么时候选课？","expected_route":"academic","gold_doc_ids":["jw-001"],"gold_answer":"选课分为预选和正选，正选在开学第一周。","tags":["academic","single_turn"]}
+{"case_id":"qa-003","question":"图书馆今天开放到几点？","expected_route":"tool","gold_doc_ids":["hq-003"],"gold_answer":"图书馆开放时间为 8:00-22:00。","tags":["tool","realtime"]}
+{"case_id":"qa-004","question":"宿舍报修怎么处理？","expected_route":"logistics","gold_doc_ids":["hq-001"],"gold_answer":"可通过后勤服务公众号提交报修。","tags":["logistics","single_turn"]}
+{"case_id":"qa-005","question":"那个专业去年分数线是多少？","expected_route":"admissions","gold_doc_ids":["zs-002"],"gold_answer":"需要结合上一轮提到的专业和年份查询。","tags":["admissions","multiturn"]}

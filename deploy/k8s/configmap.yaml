@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: campusmind-config
+  namespace: campusmind
+data:
+  APP_ENV: "prod"
+  LLM_GATEWAY_URL: "http://model-gateway:8000/v1"
+  MYSQL_DSN: "mysql://campus:${MYSQL_PASSWORD}@mysql:3306/campusmind"
+  REDIS_URL: "redis://redis:6379/0"
+  VECTOR_STORE: "milvus"
+  MCP_GATEWAY_URL: "http://mcp-gateway:8080"
+  EVAL_GATE_ENABLED: "true"

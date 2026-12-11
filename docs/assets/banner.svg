@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" role="img" aria-label="CampusMind banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071a16"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#a7f3d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="220" rx="18" fill="url(#bg)"/>
+  <circle cx="760" cy="40" r="120" fill="#34d399" opacity="0.08"/>
+  <circle cx="840" cy="190" r="90" fill="#a7f3d0" opacity="0.10"/>
+  <text x="48" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff">CampusMind</text>
+  <text x="48" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#bbf7d0">Multi-Agent Digital-Human Platform</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#dcfce7">
+    <rect x="48" y="146" width="96" height="28" rx="14" fill="#ffffff" opacity="0.10"/>
+    <text x="64" y="165">LangGraph</text>
+    <rect x="154" y="146" width="66" height="28" rx="14" fill="#ffffff" opacity="0.10"/>
+    <text x="170" y="165">RAG</text>
+    <rect x="230" y="146" width="66" height="28" rx="14" fill="#ffffff" opacity="0.10"/>
+    <text x="246" y="165">MCP</text>
+    <rect x="306" y="146" width="76" height="28" rx="14" fill="#ffffff" opacity="0.10"/>
+    <text x="322" y="165">Voice</text>
+  </g>
+  <rect x="620" y="58" width="220" height="30" rx="15" fill="url(#accent)" opacity="0.18"/>
+  <text x="640" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6ee7b7">reference implementation</text>
+</svg>

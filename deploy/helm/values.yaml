@@ -1,0 +1,42 @@
+global:
+  imageRegistry: registry.example.com/campusmind
+  imageTag: "0.1.0"
+
+backend:
+  replicaCount: 3
+  resources:
+    requests:
+      cpu: 500m
+      memory: 1Gi
+    limits:
+      cpu: "2"
+      memory: 4Gi
+
+ws:
+  replicaCount: 3
+
+ingestWorker:
+  replicaCount: 4
+
+evalWorker:
+  replicaCount: 1
+
+ingress:
+  host: campus.example.com
+  tlsSecret: campusmind-tls
+
+mysql:
+  host: mysql.campusmind.svc.cluster.local
+  database: campusmind
+
+redis:
+  host: redis.campusmind.svc.cluster.local
+
+vectorStore:
+  type: milvus
+  host: milvus.campusmind.svc.cluster.local
+
+evaluation:
+  gateEnabled: true
+  minRoutingAccuracy: 0.92
+  minRecall: 0.87

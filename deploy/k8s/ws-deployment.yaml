@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: campusmind-ws-gateway
+  namespace: campusmind
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: campusmind-ws-gateway
+  template:
+    metadata:
+      labels:
+        app: campusmind-ws-gateway
+    spec:
+      containers:
+        - name: ws
+          image: registry.example.com/campusmind/backend:0.1.0
+          command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--app-dir", "backend"]
+          envFrom:
+            - configMapRef:
+                name: campusmind-config
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: campusmind-ws
+  namespace: campusmind
+spec:
+  selector:
+    app: campusmind-ws-gateway
+  ports:
+    - port: 8000
+      targetPort: 8000

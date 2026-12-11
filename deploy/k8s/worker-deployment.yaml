@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: campusmind-ingest-worker
+  namespace: campusmind
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      app: campusmind-ingest-worker
+  template:
+    metadata:
+      labels:
+        app: campusmind-ingest-worker
+    spec:
+      containers:
+        - name: worker
+          image: registry.example.com/campusmind/backend:0.1.0
+          command: ["python", "-m", "app.workers.ingest_worker"]
+          envFrom:
+            - configMapRef:
+                name: campusmind-config
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: campusmind-eval-worker
+  namespace: campusmind
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: campusmind-eval-worker
+  template:
+    metadata:
+      labels:
+        app: campusmind-eval-worker
+    spec:
+      containers:
+        - name: worker
+          image: registry.example.com/campusmind/backend:0.1.0
+          command: ["python", "-m", "app.workers.eval_worker"]
+          envFrom:
+            - configMapRef:
+                name: campusmind-config
